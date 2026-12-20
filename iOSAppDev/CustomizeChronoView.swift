@@ -10,7 +10,7 @@ struct CustomizeChronoView: View {
 
     init(item: ChronoItem? = nil) {
         let it = item ?? ChronoItem()
-        _item = _Bindable(wrappedValue: it)
+        _item = Bindable(wrappedValue: it)
         _isNew = State(initialValue: item == nil)
     }
 

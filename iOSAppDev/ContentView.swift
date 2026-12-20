@@ -3,7 +3,7 @@ import SwiftData
 
 struct ContentView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query(sort: \ChronoItem.isPinned, order: .reverse) private var items: [ChronoItem]
+    @Query(sort: \ChronoItem.createdAt, order: .reverse) private var items: [ChronoItem]
     @State private var showCustomize = false
     @State private var editing: ChronoItem?
     @State private var fullScreen: ChronoItem?
