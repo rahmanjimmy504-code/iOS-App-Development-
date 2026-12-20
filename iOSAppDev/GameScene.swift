@@ -101,6 +101,6 @@ func turnBurst(at position: SCNVector3, color: UIColor) -> SCNParticleSystem {
     ps.isAffectedByGravity = false
     let node = SCNNode()
     node.position = position
-    ps.isEmitting = false
+    ps.birthRate = 0
     return ps
 }

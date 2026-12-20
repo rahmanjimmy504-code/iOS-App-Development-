@@ -192,10 +192,10 @@ final class GameController: ObservableObject {
 
     private func spawnTurnBurst() {
         let burst = turnBurst(at: SCNVector3(pathPos.x, 0.9, pathPos.z), color: theme.accent)
-        burst.isEmitting = true
+        burst.birthRate = 400
         let t = SCNMatrix4MakeTranslation(pathPos.x, 0.9, pathPos.z)
         scene.addParticleSystem(burst, transform: t)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { burst.isEmitting = false }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.15) { burst.birthRate = 0 }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) { self.scene.removeParticleSystem(burst) }
     }
 
