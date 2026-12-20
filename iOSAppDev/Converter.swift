@@ -18,8 +18,8 @@ struct Category: Identifiable, Hashable {
     let id = UUID()
     let name: String
     let systemImage: String
-    let units: [Unit]
     let isTemperature: Bool
+    let units: [Unit]
 }
 
 /// All categories offered by the app. Order here is the default tab order.
