@@ -38,6 +38,12 @@ struct ContentView: View {
             .toolbar { KeyboardToolbar(inputFocused: $inputFocused) }
         }
         .tint(.indigo)
+        .toolbar {
+            ToolbarItemGroup(placement: .keyboard) {
+                Spacer()
+                Button("Done") { inputFocused = false }
+            }
+        }
         .onChange(of: selectedCategory) { _, _ in
             fromUnit = 0
             toUnit = 1
@@ -158,17 +164,6 @@ struct ContentView: View {
             RoundedRectangle(cornerRadius: 12, style: .continuous)
                 .fill(Color(.tertiarySystemBackground))
         )
-    }
-}
-
-/// A small toolbar above the numeric keyboard with a Done button.
-struct KeyboardToolbar: ToolbarContent {
-    @Binding var inputFocused: Bool
-    var body: some ToolbarContent {
-        ToolbarItemGroup(placement: .keyboard) {
-            Spacer()
-            Button("Done") { inputFocused = false }
-        }
     }
 }
 
