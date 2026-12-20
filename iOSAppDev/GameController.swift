@@ -124,7 +124,7 @@ final class GameController: ObservableObject {
         }
 
         line.node.position = SCNVector3(pathPos.x, 0.9, pathPos.z)
-        line.node.eulerAngles.y = CGFloat(atan2(Double(heading.x), Double(heading.z)))
+        line.node.eulerAngles.y = Float(atan2(Double(heading.x), Double(heading.z)))
 
         progress = totalLength > 0 ? traveled / totalLength : 0
         score = Int(traveled * 10)
@@ -192,10 +192,10 @@ final class GameController: ObservableObject {
 
     private func spawnTurnBurst() {
         let burst = turnBurst(at: SCNVector3(pathPos.x, 0.9, pathPos.z), color: theme.accent)
-        burst.emitting = true
+        burst.isEmitting = true
         let t = SCNMatrix4MakeTranslation(pathPos.x, 0.9, pathPos.z)
         scene.addParticleSystem(burst, transform: t)
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { burst.emitting = false }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { burst.isEmitting = false }
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) { self.scene.removeParticleSystem(burst) }
     }
 

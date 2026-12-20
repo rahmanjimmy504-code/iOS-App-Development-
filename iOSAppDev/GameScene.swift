@@ -63,7 +63,7 @@ func buildTrackNodes(track: Track, theme: GameTheme) -> [SCNNode] {
         box.materials = [roadMat]
         let node = SCNNode(geometry: box)
         node.position = SCNVector3(mid.x, -thick / 2, mid.z)
-        node.eulerAngles.y = CGFloat(atan2(Double(vec(seg.dir).x), Double(vec(seg.dir).z)))
+        node.eulerAngles.y = Float(atan2(Double(vec(seg.dir).x), Double(vec(seg.dir).z)))
 
         for side in [-1, 1] {
             let rail = SCNBox(width: 0.22, height: CGFloat(railH),
@@ -101,6 +101,6 @@ func turnBurst(at position: SCNVector3, color: UIColor) -> SCNParticleSystem {
     ps.isAffectedByGravity = false
     let node = SCNNode()
     node.position = position
-    ps.emitting = false
+    ps.isEmitting = false
     return ps
 }
