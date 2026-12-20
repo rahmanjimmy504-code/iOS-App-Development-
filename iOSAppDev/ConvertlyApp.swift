@@ -1,10 +1,10 @@
 import SwiftUI
 
 @main
-struct LineRushApp: App {
+struct ConvertlyApp: App {
     var body: some Scene {
         WindowGroup {
-            GameContainerView()
+            ContentView()
         }
     }
 }
