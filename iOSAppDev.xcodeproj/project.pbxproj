@@ -7,27 +7,31 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AA00000000000000000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000010 /* App.swift */; };
-		AA00000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000011 /* ContentView.swift */; };
-		AA00000000000000000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000012 /* Assets.xcassets */; };
-		AA00000000000000000004 /* ChronoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000013 /* ChronoItem.swift */; };
-		AA00000000000000000005 /* ThemeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000014 /* ThemeEngine.swift */; };
-		AA00000000000000000006 /* VisualStyleCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000015 /* VisualStyleCards.swift */; };
-		AA00000000000000000007 /* CustomizeChronoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000016 /* CustomizeChronoView.swift */; };
-		AA00000000000000000008 /* FullScreenClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000017 /* FullScreenClockView.swift */; };
-		AA00000000000000000009 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000018 /* NotificationManager.swift */; };
+		AA00000000000000000020 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000010 /* App.swift */; };
+		AA00000000000000000021 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000011 /* Theme.swift */; };
+		AA00000000000000000022 /* Levels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000012 /* Levels.swift */; };
+		AA00000000000000000023 /* TrackGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000013 /* TrackGenerator.swift */; };
+		AA00000000000000000024 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000014 /* GameScene.swift */; };
+		AA00000000000000000025 /* LineNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000015 /* LineNode.swift */; };
+		AA00000000000000000026 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000016 /* AudioEngine.swift */; };
+		AA00000000000000000027 /* GameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000017 /* GameController.swift */; };
+		AA00000000000000000028 /* GameContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000018 /* GameContainerView.swift */; };
+		AA00000000000000000029 /* GameHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000019 /* GameHUD.swift */; };
+		AA0000000000000000002A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000001A /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		AA00000000000000000010 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
-		AA00000000000000000011 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		AA00000000000000000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AA00000000000000000013 /* ChronoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronoItem.swift; sourceTree = "<group>"; };
-		AA00000000000000000014 /* ThemeEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeEngine.swift; sourceTree = "<group>"; };
-		AA00000000000000000015 /* VisualStyleCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualStyleCards.swift; sourceTree = "<group>"; };
-		AA00000000000000000016 /* CustomizeChronoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomizeChronoView.swift; sourceTree = "<group>"; };
-		AA00000000000000000017 /* FullScreenClockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FullScreenClockView.swift; sourceTree = "<group>"; };
-		AA00000000000000000018 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		AA00000000000000000011 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AA00000000000000000012 /* Levels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Levels.swift; sourceTree = "<group>"; };
+		AA00000000000000000013 /* TrackGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackGenerator.swift; sourceTree = "<group>"; };
+		AA00000000000000000014 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		AA00000000000000000015 /* LineNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineNode.swift; sourceTree = "<group>"; };
+		AA00000000000000000016 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
+		AA00000000000000000017 /* GameController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameController.swift; sourceTree = "<group>"; };
+		AA00000000000000000018 /* GameContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameContainerView.swift; sourceTree = "<group>"; };
+		AA00000000000000000019 /* GameHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHUD.swift; sourceTree = "<group>"; };
+		AA0000000000000000001A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AA00000000000000000020 /* iOSAppDev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSAppDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -54,14 +58,16 @@
 			isa = PBXGroup;
 			children = (
 				AA00000000000000000010 /* App.swift */,
-				AA00000000000000000011 /* ContentView.swift */,
-				AA00000000000000000013 /* ChronoItem.swift */,
-				AA00000000000000000014 /* ThemeEngine.swift */,
-				AA00000000000000000015 /* VisualStyleCards.swift */,
-				AA00000000000000000016 /* CustomizeChronoView.swift */,
-				AA00000000000000000017 /* FullScreenClockView.swift */,
-				AA00000000000000000018 /* NotificationManager.swift */,
-				AA00000000000000000012 /* Assets.xcassets */,
+				AA00000000000000000011 /* Theme.swift */,
+				AA00000000000000000012 /* Levels.swift */,
+				AA00000000000000000013 /* TrackGenerator.swift */,
+				AA00000000000000000014 /* GameScene.swift */,
+				AA00000000000000000015 /* LineNode.swift */,
+				AA00000000000000000016 /* AudioEngine.swift */,
+				AA00000000000000000017 /* GameController.swift */,
+				AA00000000000000000018 /* GameContainerView.swift */,
+				AA00000000000000000019 /* GameHUD.swift */,
+				AA0000000000000000001A /* Assets.xcassets */,
 			);
 			path = iOSAppDev;
 			sourceTree = "<group>";
@@ -132,7 +138,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000003 /* Assets.xcassets in Resources */,
+				AA0000000000000000002A /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -143,14 +149,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000001 /* App.swift in Sources */,
-				AA00000000000000000002 /* ContentView.swift in Sources */,
-				AA00000000000000000004 /* ChronoItem.swift in Sources */,
-				AA00000000000000000005 /* ThemeEngine.swift in Sources */,
-				AA00000000000000000006 /* VisualStyleCards.swift in Sources */,
-				AA00000000000000000007 /* CustomizeChronoView.swift in Sources */,
-				AA00000000000000000008 /* FullScreenClockView.swift in Sources */,
-				AA00000000000000000009 /* NotificationManager.swift in Sources */,
+				AA00000000000000000020 /* App.swift in Sources */,
+				AA00000000000000000021 /* Theme.swift in Sources */,
+				AA00000000000000000022 /* Levels.swift in Sources */,
+				AA00000000000000000023 /* TrackGenerator.swift in Sources */,
+				AA00000000000000000024 /* GameScene.swift in Sources */,
+				AA00000000000000000025 /* LineNode.swift in Sources */,
+				AA00000000000000000026 /* AudioEngine.swift in Sources */,
+				AA00000000000000000027 /* GameController.swift in Sources */,
+				AA00000000000000000028 /* GameContainerView.swift in Sources */,
+				AA00000000000000000029 /* GameHUD.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -161,7 +169,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -191,7 +198,6 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
@@ -219,7 +225,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = ChronoCraft;
+				INFOPLIST_KEY_CFBundleDisplayName = LineRush;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndefinitePeriodicScreenUpdates = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -246,7 +252,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = ChronoCraft;
+				INFOPLIST_KEY_CFBundleDisplayName = LineRush;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndefinitePeriodicScreenUpdates = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

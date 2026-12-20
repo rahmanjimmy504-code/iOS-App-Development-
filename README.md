@@ -1,35 +1,38 @@
 # iOS App Development
 
-A SwiftUI iOS app, **ChronoCraft** — a hyper-customizable countdown & timer studio. Built
-100% with Apple frameworks (SwiftUI, SwiftData, Swift Concurrency) and **zero third-party
-dependencies**.
+A SwiftUI + SceneKit iOS game, **Line Rush** — a *Dancing Line*–style 3D runner. Tap to bend
+the glowing line along a winding track; miss a turn and you crash. Built 100% with Apple
+frameworks (SwiftUI, SceneKit, AVFoundation) and **zero third-party dependencies**.
 
 Revyl builds this app on every pull request, opens it on a cloud iOS device, exercises the
 changed flows, and posts a verdict with screenshots on the PR (Proof of Changes).
 
-## ChronoCraft
+## Line Rush
 
-- **Modes** — event countdowns, duration timers, and multi-round interval/Pomodoro loops.
-- **5 visual styles** — minimal card, circular ring, flip clock, liquid progress, dot matrix.
-- **Theming** — preset mesh-gradient themes, custom accent color, system font designs, and
-  configurable display units (compact / full / days-hours-minutes-seconds).
-- **Live Studio Gallery** — a single list with inline play/pause, pin, edit, and a
-  full-screen StandBy/Focus clock that keeps the screen awake.
-- **Customizer** — real-time preview while you tweak mode, style, theme, font, and units.
-- **Notifications** — local completion chimes plus 1-day / 1-hour countdown reminders.
+- **Core loop** — a line auto-runs forward; tap to take each upcoming turn. A wrong tap on a
+  straight section, or missing a turn, ends the run.
+- **Procedural tracks** — each level's path is generated from a fixed seed, so it's the same
+  every time you play that level (fair, learnable).
+- **5 levels** with progression — speed and turn density ramp up; clearing a level unlocks the next.
+- **Mood polish** — smooth follow-camera, per-level neon color themes, glowing rails, turn
+  particle bursts, and screen shake on crash.
+- **Music** — pluggable `MusicSource`: a built-in synthesized melody by default, or a bundled /
+  streamed NCS-style track if you supply one. Turn/crash/complete SFX are synthesized too.
 
 ## Structure
 
 - `iOSAppDev.xcodeproj` — Xcode project (single iOS app target, `iOSAppDev`)
-- `iOSAppDev/` — SwiftUI source
-  - `App.swift` — app entry, SwiftData container, notification authorization
-  - `ChronoItem.swift` — SwiftData model, enums, and live time logic
-  - `ThemeEngine.swift` — theme presets, accent-color parsing, mesh background
-  - `VisualStyleCards.swift` — the five live visual styles
-  - `ContentView.swift` — gallery, inline controls, haptics, debug seeding
-  - `CustomizeChronoView.swift` — customizable live-preview editor
-  - `FullScreenClockView.swift` — distraction-free StandBy/Focus mode
-  - `NotificationManager.swift` — local notification scheduling
+- `iOSAppDev/` — Swift source
+  - `App.swift` — app entry
+  - `GameContainerView.swift` — SwiftUI shell + `SCNView` host + game-loop bridge
+  - `GameHUD.swift` — menu / playing / result overlays + level select
+  - `GameController.swift` — simulation, camera, state machine, scoring
+  - `GameScene.swift` — SceneKit scene, camera, lights, fog, track geometry
+  - `TrackGenerator.swift` — seeded RNG, direction math, path generation
+  - `LineNode.swift` — the glowing player line
+  - `Levels.swift` — level catalog + `MusicSource` + theme palette
+  - `Theme.swift` — `GameTheme` definition
+  - `AudioEngine.swift` — procedural music + SFX, pluggable NCS source
 
 ## Local development
 
