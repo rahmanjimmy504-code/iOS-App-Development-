@@ -1,0 +1,22 @@
+project:
+    id: 2f436704-4250-4b78-9ba3-9f8f6647e6c3
+session:
+    idle_timeout_seconds: 1800
+build:
+    framework: ios
+    profiles:
+        preview:
+            ios:
+                app_id: c95c2ae5-dbf9-4c3f-970b-443daf36668b
+                build_commands:
+                    - xcodebuild -project 'iOSAppDev.xcodeproj' -scheme 'iOSAppDev' -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' ARCHS=arm64 -derivedDataPath build
+                output_path: build/Build/Products/Debug-iphonesimulator/*.app
+pr_review:
+    enabled: true
+    build:
+        kind: revyl
+        profile: preview
+    proof_of_changes:
+        enabled: true
+        harness:
+            kind: revyl
