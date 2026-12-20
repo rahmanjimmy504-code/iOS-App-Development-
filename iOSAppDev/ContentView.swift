@@ -35,7 +35,7 @@ struct ContentView: View {
             }
             .navigationTitle("Convertly")
             .background(Color(.systemGroupedBackground))
-            .toolbar { KeyboardToolbar(inputFocused: _inputFocused) }
+            .toolbar { KeyboardToolbar(inputFocused: $inputFocused) }
         }
         .tint(.indigo)
         .onChange(of: selectedCategory) { _, _ in
@@ -161,13 +161,13 @@ struct ContentView: View {
     }
 }
 
-/// A small toolbar above the numeric keyboard with Done + Swap.
+/// A small toolbar above the numeric keyboard with a Done button.
 struct KeyboardToolbar: ToolbarContent {
-    var inputFocused: FocusState<Bool>.Binding
+    @Binding var inputFocused: Bool
     var body: some ToolbarContent {
         ToolbarItemGroup(placement: .keyboard) {
             Spacer()
-            Button("Done") { inputFocused.wrappedValue = false }
+            Button("Done") { inputFocused = false }
         }
     }
 }
