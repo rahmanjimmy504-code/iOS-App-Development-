@@ -58,6 +58,7 @@ enum DisplayUnits: String, Codable, CaseIterable, Identifiable {
 @Model
 final class ChronoItem: Identifiable {
     var id: UUID
+    var createdAt: Date
     var title: String
     var emojiOrSymbol: String
     var mode: ChronoMode
@@ -90,7 +91,8 @@ final class ChronoItem: Identifiable {
          fontDesign: FontDesignOption = .rounded,
          displayUnits: DisplayUnits = .hoursMinsSecs,
          completionSound: String = "default",
-         isPinned: Bool = false) {
+         isPinned: Bool = false,
+         createdAt: Date = Date()) {
         self.id = UUID()
         self.title = title
         self.emojiOrSymbol = emojiOrSymbol
@@ -108,6 +110,7 @@ final class ChronoItem: Identifiable {
         self.displayUnits = displayUnits
         self.completionSound = completionSound
         self.isPinned = isPinned
+        self.createdAt = createdAt
     }
 
     // MARK: - Live time logic (drift-free: derives from timestamps)
