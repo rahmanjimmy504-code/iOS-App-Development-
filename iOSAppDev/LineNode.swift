@@ -16,8 +16,8 @@ final class LineNode {
         bodyMat.diffuse.contents = theme.line
         bodyMat.emission.contents = theme.line
         bodyMat.emission.intensity = 0.8
-        bodyMat.metalness = 0.5
-        bodyMat.roughness = 0.3
+        bodyMat.metalness.contents = 0.5
+        bodyMat.roughness.contents = 0.3
         let body = SCNNode(geometry: bodyGeo)
         body.eulerAngles.x = -.pi / 2
         body.position = SCNVector3(0, 0.9, 0)

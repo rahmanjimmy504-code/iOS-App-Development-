@@ -88,15 +88,15 @@ func buildTrackNodes(track: Track, theme: GameTheme) -> [SCNNode] {
 
     let roadMat = SCNMaterial()
     roadMat.diffuse.contents = theme.road
-    roadMat.roughness = 0.6
-    roadMat.metalness = 0.2
+    roadMat.roughness.contents = 0.6
+    roadMat.metalness.contents = 0.2
 
     let railMat = SCNMaterial()
     railMat.diffuse.contents = theme.rail
     railMat.emission.contents = theme.rail
     railMat.emission.intensity = 0.7
-    railMat.metalness = 0.5
-    railMat.roughness = 0.3
+    railMat.metalness.contents = 0.5
+    railMat.roughness.contents = 0.3
 
     let stripeMat = SCNMaterial()
     stripeMat.diffuse.contents = theme.accent
