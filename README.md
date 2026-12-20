@@ -3,6 +3,9 @@
 A clean, fast, **100% offline** unit converter built with SwiftUI. No third-party
 dependencies, no ads, no tracking, no data collection.
 
+**Free and open source** under the [MIT License](LICENSE) — clone it and build it
+yourself, no account or fee required.
+
 ## Features
 - 8 categories: Length, Mass, Temperature, Speed, Volume, Area, Time, Digital
 - Real-time conversion as you type
