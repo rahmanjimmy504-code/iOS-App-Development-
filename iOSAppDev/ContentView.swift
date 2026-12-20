@@ -35,7 +35,6 @@ struct ContentView: View {
             }
             .navigationTitle("Convertly")
             .background(Color(.systemGroupedBackground))
-            .toolbar { KeyboardToolbar(inputFocused: $inputFocused) }
         }
         .tint(.indigo)
         .toolbar {
