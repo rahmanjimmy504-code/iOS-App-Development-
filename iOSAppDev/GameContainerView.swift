@@ -11,10 +11,10 @@ struct GameContainerView: View {
         ZStack {
             SceneKitView(controller: controller)
                 .ignoresSafeArea()
-                .onTapGesture { controller.handleTap() }
 
             GameHUD(controller: controller, unlocked: $unlocked, showLevels: $showLevels)
         }
+        .onTapGesture { controller.handleTap() }
         .statusBarHidden()
         .preferredColorScheme(.dark)
         .sheet(isPresented: $showLevels) {

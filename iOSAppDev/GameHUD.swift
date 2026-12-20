@@ -19,6 +19,8 @@ struct GameHUD: View {
                 ResultOverlay(controller: controller, won: true)
             }
         }
+        // While playing, let taps fall through to the game's tap gesture.
+        .allowsHitTesting(controller.state != .playing)
     }
 }
 
