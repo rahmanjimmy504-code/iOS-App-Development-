@@ -7,36 +7,36 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AA00000000000000000020 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000010 /* App.swift */; };
-		AA00000000000000000021 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000011 /* Theme.swift */; };
-		AA00000000000000000022 /* Levels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000012 /* Levels.swift */; };
-		AA00000000000000000023 /* TrackGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000013 /* TrackGenerator.swift */; };
-		AA00000000000000000024 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000014 /* GameScene.swift */; };
-		AA00000000000000000025 /* LineNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000015 /* LineNode.swift */; };
-		AA00000000000000000026 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000016 /* AudioEngine.swift */; };
-		AA00000000000000000027 /* GameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000017 /* GameController.swift */; };
-		AA00000000000000000028 /* GameContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000018 /* GameContainerView.swift */; };
-		AA00000000000000000029 /* GameHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000000000000000019 /* GameHUD.swift */; };
-		AA0000000000000000002A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000001A /* Assets.xcassets */; };
+		AA200000000000000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000001 /* App.swift */; };
+		AA200000000000000002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000002 /* Theme.swift */; };
+		AA200000000000000003 /* Levels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000003 /* Levels.swift */; };
+		AA200000000000000004 /* TrackGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000004 /* TrackGenerator.swift */; };
+		AA200000000000000005 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000005 /* GameScene.swift */; };
+		AA200000000000000006 /* LineNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000006 /* LineNode.swift */; };
+		AA200000000000000007 /* AudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000007 /* AudioEngine.swift */; };
+		AA200000000000000008 /* GameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000008 /* GameController.swift */; };
+		AA200000000000000009 /* GameContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000009 /* GameContainerView.swift */; };
+		AA20000000000000000A /* GameHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA10000000000000000A /* GameHUD.swift */; };
+		AA20000000000000000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA10000000000000000B /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		AA00000000000000000010 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
-		AA00000000000000000011 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
-		AA00000000000000000012 /* Levels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Levels.swift; sourceTree = "<group>"; };
-		AA00000000000000000013 /* TrackGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackGenerator.swift; sourceTree = "<group>"; };
-		AA00000000000000000014 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
-		AA00000000000000000015 /* LineNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineNode.swift; sourceTree = "<group>"; };
-		AA00000000000000000016 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
-		AA00000000000000000017 /* GameController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameController.swift; sourceTree = "<group>"; };
-		AA00000000000000000018 /* GameContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameContainerView.swift; sourceTree = "<group>"; };
-		AA00000000000000000019 /* GameHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHUD.swift; sourceTree = "<group>"; };
-		AA0000000000000000001A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AA00000000000000000020 /* iOSAppDev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSAppDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA100000000000000001 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		AA100000000000000002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		AA100000000000000003 /* Levels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Levels.swift; sourceTree = "<group>"; };
+		AA100000000000000004 /* TrackGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackGenerator.swift; sourceTree = "<group>"; };
+		AA100000000000000005 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		AA100000000000000006 /* LineNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineNode.swift; sourceTree = "<group>"; };
+		AA100000000000000007 /* AudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngine.swift; sourceTree = "<group>"; };
+		AA100000000000000008 /* GameController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameController.swift; sourceTree = "<group>"; };
+		AA100000000000000009 /* GameContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameContainerView.swift; sourceTree = "<group>"; };
+		AA10000000000000000A /* GameHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameHUD.swift; sourceTree = "<group>"; };
+		AA10000000000000000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA10000000000000000C /* iOSAppDev.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSAppDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		AA00000000000000000031 /* Frameworks */ = {
+		AA300000000000000001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -46,36 +46,36 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		AA00000000000000000040 = {
+		AA400000000000000001 = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000041 /* iOSAppDev */,
-				AA00000000000000000042 /* Products */,
+				AA400000000000000002 /* iOSAppDev */,
+				AA400000000000000003 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		AA00000000000000000041 /* iOSAppDev */ = {
+		AA400000000000000002 /* iOSAppDev */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000010 /* App.swift */,
-				AA00000000000000000011 /* Theme.swift */,
-				AA00000000000000000012 /* Levels.swift */,
-				AA00000000000000000013 /* TrackGenerator.swift */,
-				AA00000000000000000014 /* GameScene.swift */,
-				AA00000000000000000015 /* LineNode.swift */,
-				AA00000000000000000016 /* AudioEngine.swift */,
-				AA00000000000000000017 /* GameController.swift */,
-				AA00000000000000000018 /* GameContainerView.swift */,
-				AA00000000000000000019 /* GameHUD.swift */,
-				AA0000000000000000001A /* Assets.xcassets */,
+				AA100000000000000001 /* App.swift */,
+				AA100000000000000002 /* Theme.swift */,
+				AA100000000000000003 /* Levels.swift */,
+				AA100000000000000004 /* TrackGenerator.swift */,
+				AA100000000000000005 /* GameScene.swift */,
+				AA100000000000000006 /* LineNode.swift */,
+				AA100000000000000007 /* AudioEngine.swift */,
+				AA100000000000000008 /* GameController.swift */,
+				AA100000000000000009 /* GameContainerView.swift */,
+				AA10000000000000000A /* GameHUD.swift */,
+				AA10000000000000000B /* Assets.xcassets */,
 			);
 			path = iOSAppDev;
 			sourceTree = "<group>";
 		};
-		AA00000000000000000042 /* Products */ = {
+		AA400000000000000003 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AA00000000000000000020 /* iOSAppDev.app */,
+				AA10000000000000000C /* iOSAppDev.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -83,13 +83,13 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AA00000000000000000050 /* iOSAppDev */ = {
+		AA500000000000000001 /* iOSAppDev */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA00000000000000000060 /* Build configuration list for PBXNativeTarget "iOSAppDev" */;
+			buildConfigurationList = AA900000000000000001 /* Build configuration list for PBXNativeTarget "iOSAppDev" */;
 			buildPhases = (
-				AA00000000000000000051 /* Sources */,
-				AA00000000000000000031 /* Frameworks */,
-				AA00000000000000000052 /* Resources */,
+				AA800000000000000001 /* Sources */,
+				AA300000000000000001 /* Frameworks */,
+				AA700000000000000001 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -97,25 +97,25 @@
 			);
 			name = iOSAppDev;
 			productName = iOSAppDev;
-			productReference = AA00000000000000000020 /* iOSAppDev.app */;
+			productReference = AA10000000000000000C /* iOSAppDev.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		AA00000000000000000070 /* Project object */ = {
+		AA600000000000000001 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					AA00000000000000000050 = {
+					AA500000000000000001 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = AA00000000000000000071 /* Build configuration list for PBXProject "iOSAppDev" */;
+			buildConfigurationList = AA900000000000000002 /* Build configuration list for PBXProject "iOSAppDev" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -123,49 +123,49 @@
 				en,
 				Base,
 			);
-			mainGroup = AA00000000000000000040;
-			productRefGroup = AA00000000000000000042 /* Products */;
+			mainGroup = AA400000000000000001;
+			productRefGroup = AA400000000000000003 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AA00000000000000000050 /* iOSAppDev */,
+				AA500000000000000001 /* iOSAppDev */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		AA00000000000000000052 /* Resources */ = {
+		AA700000000000000001 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA0000000000000000002A /* Assets.xcassets in Resources */,
+				AA20000000000000000B /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		AA00000000000000000051 /* Sources */ = {
+		AA800000000000000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA00000000000000000020 /* App.swift in Sources */,
-				AA00000000000000000021 /* Theme.swift in Sources */,
-				AA00000000000000000022 /* Levels.swift in Sources */,
-				AA00000000000000000023 /* TrackGenerator.swift in Sources */,
-				AA00000000000000000024 /* GameScene.swift in Sources */,
-				AA00000000000000000025 /* LineNode.swift in Sources */,
-				AA00000000000000000026 /* AudioEngine.swift in Sources */,
-				AA00000000000000000027 /* GameController.swift in Sources */,
-				AA00000000000000000028 /* GameContainerView.swift in Sources */,
-				AA00000000000000000029 /* GameHUD.swift in Sources */,
+				AA200000000000000001 /* App.swift in Sources */,
+				AA200000000000000002 /* Theme.swift in Sources */,
+				AA200000000000000003 /* Levels.swift in Sources */,
+				AA200000000000000004 /* TrackGenerator.swift in Sources */,
+				AA200000000000000005 /* GameScene.swift in Sources */,
+				AA200000000000000006 /* LineNode.swift in Sources */,
+				AA200000000000000007 /* AudioEngine.swift in Sources */,
+				AA200000000000000008 /* GameController.swift in Sources */,
+				AA200000000000000009 /* GameContainerView.swift in Sources */,
+				AA20000000000000000A /* GameHUD.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		AA00000000000000000080 /* Debug */ = {
+		AA810000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -194,7 +194,7 @@
 			};
 			name = Debug;
 		};
-		AA00000000000000000081 /* Release */ = {
+		AA810000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -217,7 +217,7 @@
 			};
 			name = Release;
 		};
-		AA00000000000000000082 /* Debug */ = {
+		AA820000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -244,7 +244,7 @@
 			};
 			name = Debug;
 		};
-		AA00000000000000000083 /* Release */ = {
+		AA820000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -274,25 +274,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AA00000000000000000060 /* Build configuration list for PBXNativeTarget "iOSAppDev" */ = {
+		AA900000000000000001 /* Build configuration list for PBXNativeTarget "iOSAppDev" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA00000000000000000082 /* Debug */,
-				AA00000000000000000083 /* Release */,
+				AA820000000000000001 /* Debug */,
+				AA820000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA00000000000000000071 /* Build configuration list for PBXProject "iOSAppDev" */ = {
+		AA900000000000000002 /* Build configuration list for PBXProject "iOSAppDev" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA00000000000000000080 /* Debug */,
-				AA00000000000000000081 /* Release */,
+				AA810000000000000001 /* Debug */,
+				AA810000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = AA00000000000000000070 /* Project object */;
+	rootObject = AA600000000000000001 /* Project object */;
 }
