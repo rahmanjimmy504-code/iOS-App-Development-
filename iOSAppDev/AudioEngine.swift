@@ -109,11 +109,12 @@ final class AudioEngine {
         for i in 0..<Int(frames) {
             let t = Double(i) / sampleRate
             let noteIdx = Int(t / noteLen) % scale.count
-            let freq = scale[noteIdx]
-            let within = (Double(i) - Double((Int(t / noteLen)) * noteFrames)) / Double(noteFrames)
+            let freq = Double(scale[noteIdx])
+            let base = Double(i) - Double((Int(t / noteLen)) * noteFrames)
+            let within = base / Double(noteFrames)
             let env = Float(sin(.pi * within))
-            let s = sin(2 * Double.pi * Double(freq) * t) * 0.16 * env
-            let bass = sin(2 * Double.pi * Double(freq / 2) * t) * 0.07
+            let s = Float(sin(2 * Double.pi * freq * t)) * Float(0.16) * env
+            let bass = Float(sin(2 * Double.pi * (freq / 2) * t)) * Float(0.07)
             ch0[i] = s + bass
             ch1[i] = s + bass
         }
@@ -132,17 +133,17 @@ final class AudioEngine {
     private func buildSfx() {
         sfxBuffers["turn"] = makeBuffer(seconds: 0.12) { t in
             let f = 880 + 440 * t
-            return Float(sin(2 * Double.pi * f * t)) * Float(exp(-t * 12)) * 0.4
+            return Float(sin(2 * Double.pi * f * t)) * Float(exp(-t * 12)) * Float(0.4)
         }
         sfxBuffers["complete"] = makeBuffer(seconds: 0.6) { t in
             let notes: [Float] = [523.25, 659.25, 783.99, 1046.5]
             let idx = min(notes.count - 1, Int(t / 0.12))
-            let f = notes[idx]
-            return Float(sin(2 * Double.pi * Double(f) * t)) * Float(exp(-t * 3)) * 0.4
+            let f = Double(notes[idx])
+            return Float(sin(2 * Double.pi * f * t)) * Float(exp(-t * 3)) * Float(0.4)
         }
         sfxBuffers["crash"] = makeBuffer(seconds: 0.45) { t in
             let n = Float.random(in: -1...1)
-            return n * Float(exp(-t * 8)) * 0.5
+            return n * Float(exp(-t * 8)) * Float(0.5)
         }
     }
 }
