@@ -54,8 +54,6 @@ final class LineNode {
         trail.particleLifeSpan = 0.6
         trail.particleVelocity = 0.5
         trail.particleSize = 0.35
-        trail.direction = SCNVector3(0, 0, -1)
-        trail.spreadingAngle = 0.4
         trail.particleColor = theme.line
         trail.blendMode = .additive
         trail.emitterShape = SCNSphere(radius: 0.3)
